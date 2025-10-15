@@ -1,0 +1,7 @@
+.idea
+quicknotes/.idea
+quicknotes/client/node_modules
+quicknotes/server/node_modules
+
+
+
